@@ -1,0 +1,3 @@
+# app-ads.txt for The Ball (DumpleCo)
+# Replace these comment lines with the lines LevelPlay gives you:
+# LevelPlay dashboard -> Settings / Account -> app-ads.txt -> copy all lines and paste them below.
